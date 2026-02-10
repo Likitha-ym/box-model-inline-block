@@ -1,0 +1,29 @@
+.blog-post {
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    border: 1px solid #e0e0e0;
+}
+
+.post-meta {
+    margin-top: 30px;
+}
+
+.post-meta span {
+    margin-right: 20px;
+}
+
+
+.related-links {
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    border: 1px solid #e0e0e0;
+}
+
+.related-links a {
+    display: block;
+    margin-bottom: 10px;
+}
